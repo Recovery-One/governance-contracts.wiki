@@ -1,15 +1,15 @@
 # Official token contract
 
-* [0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE](https://explorer.harmony.one/address/0xccf81e121c6c916f57137e2ad05e121bbf28ccce?activeTab=7)
+* [0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133](https://explorer.harmony.one/address/0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133?activeTab=7)
 
 # Supported tokens 
 
-| Token   | ERC20 Contract                             | Peg Ratio (in 10,000) |
+| Token   | ERC20 Contract                             | Peg Ratio |
 |---------|--------------------------------------------|-----------------------|
-| 1USDC   | [0x985458E523dB3d53125813eD68c274899e9DfAb4](https://explorer.harmony.one/address/0x985458E523dB3d53125813eD68c274899e9DfAb4) | 384172                |
+| 1USDC   | [0x985458E523dB3d53125813eD68c274899e9DfAb4](https://explorer.harmony.one/address/0x985458E523dB3d53125813eD68c274899e9DfAb4) | 384172000000000000                |
 | 1ETH    | [0x6983D1E6DEf3690C4d616b13597A09e6193EA013](https://explorer.harmony.one/address/0x6983D1E6DEf3690C4d616b13597A09e6193EA013) | 422589320             |
-| 1WBTC   | [0x3095c7557bCb296ccc6e363DE01b760bA031F2d9](https://explorer.harmony.one/address/0x3095c7557bCb296ccc6e363DE01b760bA031F2d9) | 7683442182            |
-| 1USDT   | [0x3C2B8Be99c50593081EAA2A724F0B8285F5aba8f](https://explorer.harmony.one/address/0x3C2B8Be99c50593081EAA2A724F0B8285F5aba8f) | 384172                |
+| 1WBTC   | [0x3095c7557bCb296ccc6e363DE01b760bA031F2d9](https://explorer.harmony.one/address/0x3095c7557bCb296ccc6e363DE01b760bA031F2d9) | 76834421820000000000            |
+| 1USDT   | [0x3C2B8Be99c50593081EAA2A724F0B8285F5aba8f](https://explorer.harmony.one/address/0x3C2B8Be99c50593081EAA2A724F0B8285F5aba8f) | 384172000000000000                |
 | 1DAI    | [0xEf977d2f931C1978Db5F6747666fa1eACB0d0339](https://explorer.harmony.one/address/0xEf977d2f931C1978Db5F6747666fa1eACB0d0339) | 384172                |
 | 1FRAX   | [0xeB6C08ccB4421b6088e581ce04fcFBed15893aC3](https://explorer.harmony.one/address/0xeB6C08ccB4421b6088e581ce04fcFBed15893aC3) | 384172                |
 | 1BUSD   | [0xE176EBE47d621b984a73036B9DA5d834411ef734](https://explorer.harmony.one/address/0xE176EBE47d621b984a73036B9DA5d834411ef734) | 384172                |
@@ -30,7 +30,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 3. Go to Contract => Write Contract
 4. Click connect to metamask
 5. In approve box
-* Spender: 0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE
+* Spender: 0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133
 * Amount : 10000000000000000000000000000
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 100,000
@@ -43,7 +43,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 
 # Step 2: Stake the token
 
-1. Go to rONE Contract [0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE](https://explorer.harmony.one/address/0xccf81e121c6c916f57137e2ad05e121bbf28ccce?activeTab=7)
+1. Go to rONE Contract [0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133](https://explorer.harmony.one/address/0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133?activeTab=7)
 2. Go to contract => Write Contract
 3. Click connect to metamask
 4. Find "Stake"
