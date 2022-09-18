@@ -17,7 +17,7 @@
 | bscBUSD | [0x0aB43550A6915F9f67d0c454C2E90385E6497EaA](https://explorer.harmony.one/address/0x0aB43550A6915F9f67d0c454C2E90385E6497EaA) | 384172                |
 | 1FXS    | [0x775d7816afbEf935ea9c21a3aC9972F269A39004](https://explorer.harmony.one/address/0x775d7816afbEf935ea9c21a3aC9972F269A39004) | 2043795               |
 
-Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
+Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603; Peg ratio also reflects decimals of 1USDC, 1USDT at 6 decimals and 1WBTC at 9 decimals
 
 # Video tutorial
 
