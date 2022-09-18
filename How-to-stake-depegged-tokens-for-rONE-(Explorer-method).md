@@ -61,4 +61,3 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 400,000
 5. Submit it
-6. You should have rONE in your account.
