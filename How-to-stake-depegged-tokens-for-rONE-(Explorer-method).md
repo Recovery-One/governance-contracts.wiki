@@ -21,7 +21,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 
 # Video tutorial
 
-[![Watch the video](https://user-images.githubusercontent.com/696643/190884875-3f82553c-2853-4313-b4bf-ccd54c8fceac.png)](https://drive.google.com/file/d/1NjwrKQafe-zFJP6CdM11TPlaG_RGJhgB/view?usp=sharing)
+[![Watch the video](https://user-images.githubusercontent.com/696643/190884875-3f82553c-2853-4313-b4bf-ccd54c8fceac.png)](https://www.youtube.com/watch?v=UW2WU-koYt8&feature=emb_logo)
 
 # Step 1: Approve the token
 
