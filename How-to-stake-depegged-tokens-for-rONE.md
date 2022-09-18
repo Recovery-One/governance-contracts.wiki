@@ -66,6 +66,8 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603; Peg ratio 
 * Edit gas and put 150 gwei at least, gas limit 400,000
 5. Submit it
 
-# If you previous staked on this old contract, please unstake:
+# Misc
+
+If you previous staked on this old contract, please unstake:
 
 * 0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE
