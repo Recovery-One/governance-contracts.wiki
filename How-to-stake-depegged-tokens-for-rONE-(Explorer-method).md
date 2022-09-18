@@ -43,7 +43,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 2. Go to contract => Write Contract
 3. Click connect to metamask
 4. Find "Stake"
-* Enter erc20 address from previous section
+* Enter Use erc20 address from step 1
 * Amount: Use number from step 1
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 400,000
