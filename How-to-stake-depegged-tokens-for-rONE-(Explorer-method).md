@@ -2,7 +2,7 @@
 
 * [0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE](https://explorer.harmony.one/address/0xccf81e121c6c916f57137e2ad05e121bbf28ccce?activeTab=7)
 
-# Supported tokens
+# Supported tokens 
 
 | Token   | ERC20 Contract                             | Peg Ratio (in 10,000) |
 |---------|--------------------------------------------|-----------------------|
@@ -16,6 +16,8 @@
 | bscBNB  | 0xb1f6E61E1e113625593a22fa6aa94F8052bc39E0 | 84517864              |
 | bscBUSD | 0x0aB43550A6915F9f67d0c454C2E90385E6497EaA | 384172                |
 | 1FXS    | 0x775d7816afbEf935ea9c21a3aC9972F269A39004 | 2043795               |
+
+Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 
 # Step 1: Approve the token
 
