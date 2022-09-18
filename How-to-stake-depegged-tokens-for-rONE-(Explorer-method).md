@@ -30,6 +30,11 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 * Amount : 10000000000000000000000000000
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 100,000
+6. Get your balance
+* Click on READ
+* Go to balanceOf, and enter your address
+* Click Query
+* Copy this number for step 2 
 6. Submit it
 
 # Step 2: Stake the token
@@ -39,7 +44,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 3. Click connect to metamask
 4. Find "Stake"
 * Enter erc20 address from previous section
-* Amount: Convert the amount to wei at https://eth-converter.com and paste
+* Amount: Use number from step 1
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 400,000
 5. Submit it
