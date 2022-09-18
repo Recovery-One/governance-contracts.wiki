@@ -20,7 +20,7 @@
 # Step 1: Approve the token
 
 1. Open your account in explorer
-2. Find the token you want to stake
+2. Find the token you want to stake (Save this address for Step 2)
 3. Go to Contract => Write Contract
 4. In approve box
 * Spender: 0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE
