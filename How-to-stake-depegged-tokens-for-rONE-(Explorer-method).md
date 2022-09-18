@@ -2,7 +2,7 @@
 
 * [0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE](https://explorer.harmony.one/address/0xccf81e121c6c916f57137e2ad05e121bbf28ccce?activeTab=7)
 
-# Approve the token
+# Step 1: Approve the token
 
 1. Open your account in explorer
 2. Find the token you want to stake
@@ -14,7 +14,7 @@
 * Edit gas and put 150 gwei at least, gas limit 100,000
 5. Submit it
 
-# Stake the token
+# Step 2: Stake the token
 
 1. Go to rONE Contract [0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE](https://explorer.harmony.one/address/0xccf81e121c6c916f57137e2ad05e121bbf28ccce?activeTab=7)
 2. Go to contract => Write Contract
