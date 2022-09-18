@@ -56,7 +56,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603; Peg ratio 
 
 # How to Unstake
 
-1. Go to rONE Contract [0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE](https://explorer.harmony.one/address/0xccf81e121c6c916f57137e2ad05e121bbf28ccce?activeTab=7)
+1. Go to rONE Contract [0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133](https://explorer.harmony.one/address/0x9De4d1267a1075E994ddc8d6bC31b9056B9b4133?activeTab=7)
 2. Go to contract => Write Contract
 3. Click connect to metamask
 4. Find "Unstake"
@@ -65,3 +65,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603; Peg ratio 
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 400,000
 5. Submit it
+
+# If you previous staked on this old contract, please unstake:
+
+* 0xCCF81E121c6c916f57137e2Ad05E121BbF28cccE
