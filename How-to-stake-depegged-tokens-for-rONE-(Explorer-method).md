@@ -39,7 +39,7 @@ Pegged price is based on 6/23/2022 prices, and ONE price of $0.02603
 3. Click connect to metamask
 4. Find "Stake"
 * Enter erc20 address from previous section
-* Amount: Convert the amount to gwei at https://eth-converter.com and paste
+* Amount: Convert the amount to wei at https://eth-converter.com and paste
 * Click WRITE
 * Edit gas and put 150 gwei at least, gas limit 400,000
 5. Submit it
